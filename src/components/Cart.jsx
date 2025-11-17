@@ -1,8 +1,4 @@
-import { useState } from "react";
-
-const Cart = () => {
-  const [cartItems, setCartItems] = useState(0);
-
+const Cart = ({ cartItems, setCartItems }) => {
   return (
     <div className="flex justifyContentBetween alignItemsCenter">
       <span>{cartItems}</span>

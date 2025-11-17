@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import Cart from "./Cart";
 
-const Header = () => {
+const Header = ({ cartItems, setCartItems }) => {
   return (
     <div className="flex justifyContentBetween alignItemsCenter">
       <ul className="menu">
@@ -13,7 +13,7 @@ const Header = () => {
           <NavLink to="/redux">Redux</NavLink>
         </li>
       </ul>
-      <Cart />
+      <Cart cartItems={cartItems} setCartItems={setCartItems} />
     </div>
   );
 };
