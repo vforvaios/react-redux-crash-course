@@ -1,8 +1,8 @@
-/* eslint-disable react-refresh/only-export-components */
-import withToggle from "./hocs/withToggle";
 import Dialog from "./Dialog";
+import useToggle from "./hooks/useToggle";
 
-const MainComponent = ({ toggle, setToggle }) => {
+const MainComponent = () => {
+  const { toggle, setToggle } = useToggle();
   return (
     <div>
       Hi<button onClick={() => setToggle(true)}>Open Dialog component</button>
@@ -11,4 +11,4 @@ const MainComponent = ({ toggle, setToggle }) => {
   );
 };
 
-export default withToggle(MainComponent);
+export default MainComponent;

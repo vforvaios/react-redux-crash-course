@@ -1,8 +1,9 @@
-/* eslint-disable react-refresh/only-export-components */
 import AnotherDialog from "./AnotherDialog";
-import withToggle from "./hocs/withToggle";
+import useToggle from "./hooks/useToggle";
 
-const Footer = ({ cartItems, toggle, setToggle }) => {
+const Footer = ({ cartItems }) => {
+  const { toggle, setToggle } = useToggle();
+
   return (
     <div className="footer">
       <div>Footer</div>
@@ -15,4 +16,4 @@ const Footer = ({ cartItems, toggle, setToggle }) => {
   );
 };
 
-export default withToggle(Footer);
+export default Footer;
