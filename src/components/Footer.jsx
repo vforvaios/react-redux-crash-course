@@ -1,4 +1,4 @@
-import AnotherDialog from "./AnotherDialog";
+import Dialog from "./Dialog";
 import useToggle from "./hooks/useToggle";
 
 const Footer = ({ cartItems }) => {
@@ -11,7 +11,9 @@ const Footer = ({ cartItems }) => {
         <span>{cartItems}</span>
       </div>
       <button onClick={() => setToggle(true)}>Open Another dialog</button>
-      <AnotherDialog open={toggle} onClose={setToggle} />
+      <Dialog open={toggle} onClose={setToggle}>
+        Different message here! U SEE?
+      </Dialog>
     </div>
   );
 };

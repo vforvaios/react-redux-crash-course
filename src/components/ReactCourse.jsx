@@ -11,7 +11,6 @@ const ReactCourse = () => {
       <div className="main-wrapper">
         <MainComponent />
       </div>
-      ;
       <Footer cartItems={cartItems} />
     </>
   );

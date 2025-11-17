@@ -5,8 +5,15 @@ const MainComponent = () => {
   const { toggle, setToggle } = useToggle();
   return (
     <div>
-      Hi<button onClick={() => setToggle(true)}>Open Dialog component</button>
-      <Dialog open={toggle} onClose={setToggle} />
+      <p>Hi</p>
+      <div>
+        <button onClick={() => setToggle(true)}>
+          OPEN MODAL WITH A CONFIRMATION MESSAGE
+        </button>
+      </div>
+      <Dialog open={toggle} onClose={setToggle}>
+        Are you sure you want to delete this?
+      </Dialog>
     </div>
   );
 };
