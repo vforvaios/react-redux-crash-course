@@ -1,15 +1,13 @@
 import { NavLink } from "react-router-dom";
-import Cart from "./react/Cart";
+import Cart from "./Cart";
 
 const Header = () => {
   return (
     <div className="flex justifyContentBetween alignItemsCenter">
       <ul className="menu">
+        <li></li>
         <li>
-          <NavLink to="/">Home</NavLink>
-        </li>
-        <li>
-          <NavLink to="/react">React</NavLink>
+          <NavLink to="/">React</NavLink>
         </li>
         <li>
           <NavLink to="/redux">Redux</NavLink>
