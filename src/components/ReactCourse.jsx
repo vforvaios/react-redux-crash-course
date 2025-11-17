@@ -1,5 +1,6 @@
 import Header from "./Header";
 import Footer from "./Footer";
+import MainComponent from "./MainComponent";
 import { useState } from "react";
 
 const ReactCourse = () => {
@@ -7,7 +8,10 @@ const ReactCourse = () => {
   return (
     <>
       <Header cartItems={cartItems} setCartItems={setCartItems} />
-      <div className="main-wrapper">Hi</div>;
+      <div className="main-wrapper">
+        <MainComponent />
+      </div>
+      ;
       <Footer cartItems={cartItems} />
     </>
   );
